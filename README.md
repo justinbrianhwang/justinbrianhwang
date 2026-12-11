@@ -1,6 +1,6 @@
 <h1>Sunjun Hwang</h1>
 
-<img src="assets/images/profile-card.png" alt="Sunjun Hwang - Quantum & AI & Autonomous Driving" width="680" />
+<img src="assets/images/research.gif" alt="Research visualization: quantum circuits, AI security, autonomous driving and FPGA" width="680" />
 
 <p>
   <b>Researcher</b> &nbsp;&mdash;&nbsp; Quantum Computing · AI Security · Systems &amp; Compilers<br>
